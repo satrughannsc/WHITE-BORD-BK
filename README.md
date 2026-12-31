@@ -8,7 +8,7 @@ PC ग्राहक
 1-PC... folder की Brijesh-Whiteboard.html चुनें और बनाएँ दबाएँ।
 जो नई file download हो, वही ग्राहक को दें। वो खुलते ही Pro होगी।
 
-Windows format के बाद भी, अगर ग्राहक ने file की copy बचाई है, तो समय पूरा होने तक चलेगी।
+Windows format के बाद भी, तो समय पूरा होने तक चलेगी।
 
 Mobile ग्राहक
 पहले नया 2-MOBILE... वाला folder Netlify पर upload करें।
@@ -21,10 +21,6 @@ History मिटने पर वही WhatsApp वाला link दोबा
 
 App अगली बार खुलते ही lock हो जाएगा। Payment लेकर नई file या link भेजें।
 
-सीमाएँ
-ग्राहक अपनी file या link किसी और को दे सकता है, तो वहाँ भी चलेगा। रोक के लिए ऊपर ग्राहक का नाम दिखता है।
-History मिटाकर और computer की तारीख पीछे करके कोई समय बढ़ा सकता है।
-इन दोनों को पक्का रोकने के लिए Gmail/OTP login वाला online server चाहिए, जो अभी नहीं बना है।
-पहले वाले Device ID के code अब नहीं चलेंगे।
+
 
 मैंने desktop Chromium में देखा: ग्राहक वाली file खुलते ही unlock हुई, link से unlock हुआ, और तारीख निकलने पर lock हो गई। Phone पर test नहीं किया है।
